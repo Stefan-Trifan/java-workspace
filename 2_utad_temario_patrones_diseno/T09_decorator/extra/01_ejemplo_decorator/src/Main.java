@@ -10,18 +10,8 @@ public class Main
         Bebida cafeConLeche = new ConLeche(new Cafe());
         Bebida cafeCompleto = new ConAzucar(new ConLeche(new Cafe()));
 
-        System.out.printf("%s -> %.2f%n",
-            cafe.getDescripcion(),
-            cafe.getPrecio());
-        System.out.printf("%s -> %.2f%n",
-            cafeConLeche.getDescripcion(),
-            cafeConLeche.getPrecio());
-        System.out.printf("%s -> %.2f%n",
-            cafeCompleto.getDescripcion(),
-            cafeCompleto.getPrecio());
-
-        // Forma compacta
         System.out.println();
+        // Forma compacta
 
         Bebida cafecito = new Cafe();
         cafecito = new ConLeche(cafecito);

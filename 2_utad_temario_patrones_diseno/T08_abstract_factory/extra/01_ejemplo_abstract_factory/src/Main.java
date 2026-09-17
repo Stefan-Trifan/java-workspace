@@ -2,7 +2,7 @@ public class Main
 {
     public static void main(String[] args)
     {
-        System.out.println("\n_______________________START\n");
+        System.out.println("\n________START\n");
 
         GUIFactory factory = new MacFactory();
 
@@ -12,6 +12,6 @@ public class Main
         button.render();
         checkbox.render();
 
-        System.out.println("\n_______________________END\n");
+        System.out.println("\n________END\n");
     }
 }
